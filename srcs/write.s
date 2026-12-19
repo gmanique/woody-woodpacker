@@ -1,5 +1,5 @@
 
-// This is here solely to test the Makefile behaviour regarding compilation of C and ASN
+; This is here solely to test the Makefile behaviour regarding compilation of C and ASN
 
 section .text
 	global ft_write

@@ -12,7 +12,7 @@ INCLUDES		:= -Iincludes
 DEP_FLAGS		:= -MMD -MP
 SHELL			:= bash
 
-BASE_SRC		:= main.c write.s
+BASE_SRC		:= error.c main.c read.c utilsLibc.c write.s
 SRC				:= $(addprefix $(SRC_DIR)/, $(BASE_SRC))
 OBJ				:= $(patsubst $(SRC_DIR)/%.c,$(OBJ_DIR)/%.o,$(filter %.c,$(SRC))) \
 				   $(patsubst $(SRC_DIR)/%.s,$(OBJ_DIR)/%.o,$(filter %.s,$(SRC)))
