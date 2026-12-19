@@ -1,5 +1,5 @@
 .PHONY: stats
-stats:
+stats:				## Prints the repository stats
 	@printf "\n$(BOLD)$(BRIGHT_CYAN)═══ Project Statistics ($(NAME)) ═══$(RESET)\n\n"
 	@CODE_FILES=$$(find $(SRC_DIR) $(INC_DIRS) -type f \( -name "*.c" -o -name "*.h" -o -name "*.s" \) 2>/dev/null); \
 	FILE_COUNT=$$(echo "$$CODE_FILES" | sed '/^$$/d' | wc -l); \
